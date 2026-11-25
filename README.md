@@ -1,114 +1,40 @@
-<!-- HEADER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:003554,100:00F7FF&height=220&section=header&text=Jo%C3%A3o%20Paulo%20Albuquerque%20de%20Almeida%20Marques&fontSize=28&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Mobile%20%7C%20Web%20%7C%20AI%20Developer&descSize=18&descAlignY=58&descColor=90E0EF" />
-<br/>
-<!-- TYPING SVG -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=900&lines=%F0%9F%9A%80+Building+products+with+real+impact;%F0%9F%93%B1+Swift+%26+iOS+Developer;%F0%9F%8C%90+Web+%26+Mobile+Engineer;%F0%9F%A4%96+AI+Enthusiast;%F0%9F%8D%8E+Apple+Developer+Academy" alt="Typing SVG" />
-</div>
-<br/>
-<!-- SOCIAL BADGES -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=jotape12-Dev&label=Profile+Views&color=00F7FF&style=flat-square" alt="profile views" />
-  &nbsp;
-  <a href="https://www.linkedin.com/in/joao-paulo-albuquerque-de-almeida-marques-2a6b6b2a8/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/_.jotape__">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:joaopauloalbuquerque606@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</div>
-<br/>
- 
-## 👨‍💻 Sobre mim
- 
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="coding gif"/>
-</div>
-<br/>
-Sou João Paulo Albuquerque de Almeida Marques, estudante do 5º semestre de Ciência da Computação na Universidade Católica de Brasília e Desenvolvedor na Apple Developer Academy.
- 
-```yaml
-name    : "João Paulo Albuquerque de Almeida Marques"
-role    : "Mobile & Web Developer"
-location: "Brasília, Brasil 🇧🇷"
-education:
-  - "Ciência da Computação @ UCB"
-  - "Apple Developer Academy"
-focus:
-  - "📱 Apps iOS com Swift & SwiftUI"
-  - "🌐 Aplicações Web modernas"
-  - "🤖 Inteligência Artificial"
-  - "⚙️ Boas práticas de Engenharia"
-open_to : "Colaborações & Oportunidades"
-```
- 
-<br/>
- 
-## 🏆 GitHub Trophies
- 
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=jotape12-Dev&theme=onestar&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="trophies" />
-</div>
-<br/>
+# João Paulo Albuquerque
 
- 
-## 🧰 Tech Stack
- 
-<div align="center">
-  <p><strong>📱 iOS & Apple</strong></p>
-  <img src="https://skillicons.dev/icons?i=swift,xcode,apple&perline=6" alt="iOS" />
-  <br/><br/>
- 
-  <p><strong>🤖 Android</strong></p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio&perline=6" alt="Android" />
-  <br/><br/>
- 
-  <p><strong>🌐 Cross-Platform & Web</strong></p>
-  <img src="https://skillicons.dev/icons?i=flutter,react,ts,js,html,css,tailwind&perline=7" alt="cross-platform and web" />
-  <br/><br/>
- 
-  <p><strong>⚙️ Backend & Database</strong></p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python,postgresql,mysql,supabase,firebase&perline=6" alt="backend and database" />
-  <br/><br/>
- 
-  <p><strong>🛠️ Ferramentas & Plataformas</strong></p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,postman,vscode,docker&perline=6" alt="tools" />
-</div>
-<br/>
+**iOS Developer | Swift, SwiftUI, UIKit & Applied AI**  
+Brasília, Brazil (UTC-3 · Remote) · Apple Developer Academy | UCB
 
- 
-## 📊 GitHub Stats
- 
-<div align="center">
-  <img height="185em" src="https://streak-stats.demolab.com/?user=jotape12-Dev&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=00F7FF&fire=00D0FF&currStreakLabel=00F7FF&sideLabels=90E0EF&dates=555555" alt="streak" />
-  &nbsp;
-  <img height="185em" src="https://github-stats-extended.vercel.app/api?username=jotape12-Dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00D0FF&text_color=CCCCCC" alt="stats" />
-</div>
-<br/>
-<div align="center">
-  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jotape12-Dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=CCCCCC" alt="top langs" />
-</div>
-<br/>
- 
-## 📈 Activity Graph
- 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jotape12-Dev&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F7FF&line=00B4D8&point=FFFFFF&area=true&area_color=003554" alt="activity graph" />
-</div>
-<br/>
- 
-## 🔝 Projeto em Destaque
- 
-<div align="center">
-  <a href="https://github.com/jotape12-Dev/SparkApp">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=jotape12-Dev&repo=SparkApp&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00D0FF" alt="SparkApp" />
-  </a>
-</div>
-<br/>
-<!-- FOOTER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,60:003554,100:0D1117&height=130&section=footer" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-paulo-albuquerque/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://portifolio-drab-theta.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:joaopauloalbuquerque606@gmail.com)
+
+---
+
+### About
+
+iOS Developer focused on native Apple apps (**Swift, SwiftUI, UIKit**) and applied AI integration (**LLMs, CoreML, Vision**).  
+Currently at the **Apple Developer Academy | UCB** (02/2025 – 12/2026), Software Development Intern at **SEAGRI-DF** (MySQL/SQL), and pursuing a B.S. in Computer Science at **UCB** (expected 12/2027).
+
+Published **7 apps on the App Store** — each with **200+ downloads** and **5.0 ratings** (including **1,000+ downloads** on Dotch).
+
+---
+
+### Published App Store Apps
+
+| App | Platform | Stack | Highlights | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **Dotch: The File Notch** | macOS | SwiftUI, Core Animation, Metal, Swift Testing | **1,000+ downloads**, 22.8K impressions, 6.53% conv., <1% crash rate | [Mac App Store](https://apps.apple.com/us/app/dotch-the-file-notch/id6786852922?mt=12) |
+| **LapidaAI** | iOS | SwiftUI, StoreKit 2, Apple Sign In, LLM, XCTest | AI resume analyzer with structured ATS feedback & IAP | [App Store](https://apps.apple.com/us/app/lapidaai/id6761161953) |
+| **Croak** | iOS | SwiftUI, CoreML, Vision, AVFoundation | Real-time on-device gesture recognition game profiled with Instruments | [App Store](https://apps.apple.com/us/app/croak-make-the-magic/id6752270992) |
+| **Libree** | iOS | SwiftUI, Vision, CoreML, Swift Testing | Brazilian Sign Language (LIBRAS) learning app with on-device CV | [App Store](https://apps.apple.com/us/app/libree-ensino-de-libras/id6761421768) |
+| **Axion** | iOS / Android | Flutter, Dart, Supabase, LLM | Voice-based AI technical & behavioral interview simulator | [App Store](https://apps.apple.com/us/app/axion/id6761637475) |
+| **Memora** | iOS / Android | React Native (Expo), OCR (ML Kit), RevenueCat, Supabase | AI flashcards with OCR, SM-2 spaced repetition & freemium IAP | [App Store](https://apps.apple.com/us/app/memora-flashcards-com-ia/id6761787826) |
+| **Spark** | iOS | SwiftUI, SwiftData | Native workout tracker with local persistence | [App Store](https://apps.apple.com/br/app/spark-treine-inteligente/id6747363347) |
+
+---
+
+### Core Stack
+
+- **iOS & Apple Ecosystem:** Swift, SwiftUI, UIKit (View Code / XIBs), Swift Concurrency (`async/await`), Combine, Core Data, SwiftData, StoreKit 2, CoreML, Vision, AVFoundation, Core Animation, Metal, WidgetKit, APNs, XCTest, Swift Testing, Instruments, SPM, Keychain, SSL Pinning
+- **Applied AI & Data:** LLM integration (OpenAI API, Mistral), structured output, on-device computer vision, OCR (ML Kit), SQL, MySQL, Supabase (PostgreSQL), Firebase
+- **Architecture & Engineering:** MVVM, Clean Architecture, Coordinators, SOLID, REST APIs, Git/GitHub, GitHub Actions (CI/CD), Accessibility
+- **Cross-Platform:** Flutter (Dart), React Native (Expo, TypeScript)
