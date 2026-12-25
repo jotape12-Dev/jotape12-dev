@@ -1,6 +1,6 @@
 # João Paulo Albuquerque
 
-**iOS Developer | Swift, SwiftUI, UIKit & Applied AI**  
+**Mobile Fullstack Developer | Forward Deployed Engineer (FDE) | iOS, Android & Applied AI**  
 Brasília, Brazil (UTC-3 · Remote) · Apple Developer Academy | UCB
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-paulo-albuquerque/)
@@ -11,10 +11,10 @@ Brasília, Brazil (UTC-3 · Remote) · Apple Developer Academy | UCB
 
 ### About
 
-iOS Developer focused on native Apple apps (**Swift, SwiftUI, UIKit**) and applied AI integration (**LLMs, CoreML, Vision**).  
+I build mobile products across **iOS and Android**, from native interfaces to backend and AI integrations. My work combines **Swift, SwiftUI, UIKit, Kotlin, Flutter, React Native, APIs, SQL, and applied AI**. I enjoy working close to users and teams to turn real problems into shipped software, bringing a **Forward Deployed Engineer** mindset to product development.  
 Currently at the **Apple Developer Academy | UCB** (02/2025 – 12/2026), Software Development Intern at **SEAGRI-DF** (MySQL/SQL), and pursuing a B.S. in Computer Science at **UCB** (expected 12/2027).
 
-Published **7 apps on the App Store** — each with **200+ downloads** and **5.0 ratings** (including **1,000+ downloads** on Dotch).
+Published **7 apps on the App Store**, including **1,000+ downloads** on Dotch.
 
 ---
 
@@ -35,6 +35,6 @@ Published **7 apps on the App Store** — each with **200+ downloads** and **5.0
 ### Core Stack
 
 - **iOS & Apple Ecosystem:** Swift, SwiftUI, UIKit (View Code / XIBs), Swift Concurrency (`async/await`), Combine, Core Data, SwiftData, StoreKit 2, CoreML, Vision, AVFoundation, Core Animation, Metal, WidgetKit, APNs, XCTest, Swift Testing, Instruments, SPM, Keychain, SSL Pinning
+- **Android & Cross-Platform:** Kotlin, Android, Flutter (Dart), React Native (Expo, TypeScript)
 - **Applied AI & Data:** LLM integration (OpenAI API, Mistral), structured output, on-device computer vision, OCR (ML Kit), SQL, MySQL, Supabase (PostgreSQL), Firebase
 - **Architecture & Engineering:** MVVM, Clean Architecture, Coordinators, SOLID, REST APIs, Git/GitHub, GitHub Actions (CI/CD), Accessibility
-- **Cross-Platform:** Flutter (Dart), React Native (Expo, TypeScript)
